@@ -43,4 +43,24 @@ Single Checkout Page: Single, easy checkout with payment security, reservation c
 
 Significance of Design to Be User-Friendly:The booking system has to be designed in a user-friendly way, thus reducing frictions during the booking process. Strict navigation, intuitive designs and responsive features improve credibility and user-friendliness. With the enhancement of accessibility and visual flow, users can do the bookings in less time and with more confidence resulting in an increase in the satisfaction and conversion rates.
 
+Color Styles
+Primary: #FF5A5F
+
+Secondary: #008489
+
+Background: #FFFFFF
+
+Text: #222222
+
+Secondary Text: #717171
+
+Typography
+Primary Font: Circular, Medium (500), 16px
+
+Headings: Circular, Bold (700), 24px–32px
+
+Secondary Text: Circular, Book (400), 14px
+
+Importance:To determine design properties guarantees aesthetic continuity, proper design-to-code mapping and team cooperation within the designer and developer team, which leads to coherent and user-friendly interfaces.
+
 
