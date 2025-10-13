@@ -12,3 +12,35 @@ Version Control: Git & GitHub
 UI/UX Design:Figma
 
 The project is a practical study in order to perfect scalable app architecture and interactive user interface development.
+
+# UI/UX Design Planning
+Design Goals
+
+Design seamless booking experience: Reduce the gap between the search and the reservation.
+
+Be visually consistent: Have a unified appearance and feel of all pages.
+
+Make sure fast loading times: Aesthetics and code optimization.
+
+Focus on being mobile friendly: Ensuring a smooth experience on all devices.
+
+Key Features
+
+Search and filtering of property- enable users to search according to price, location or type.
+
+In-depth property viewing- Include all the details, pictures, and availability.
+
+Safe checkout procedure - facilitate safe and easy payments.
+
+User validation- enable registration and log-in and profile management.
+
+Primary Pages
+Property Listing View: Grid listing of properties on offer that can be filtered by the price, location and amenities.
+
+Listing Detailed View :Full property description and quality images, list of amenities, host, and reservation form.
+
+Single Checkout Page: Single, easy checkout with payment security, reservation confirmation and reservation summary.
+
+Significance of Design to Be User-Friendly:The booking system has to be designed in a user-friendly way, thus reducing frictions during the booking process. Strict navigation, intuitive designs and responsive features improve credibility and user-friendliness. With the enhancement of accessibility and visual flow, users can do the bookings in less time and with more confidence resulting in an increase in the satisfaction and conversion rates.
+
+
